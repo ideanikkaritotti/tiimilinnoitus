@@ -1,1 +1,1 @@
-https://ideanikkaritotti.github.io/tiimilinnoitus2
+https://ideanikkaritotti.github.io/tiimilinnoitus
